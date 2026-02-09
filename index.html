@@ -3,17 +3,25 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b6efd">
     <title>TechNow - Serviços de TI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <h1 class="brand">TechNow</h1>
+        <div class="brand-wrap">
+          <h1 class="brand">TechNow</h1>
+          <p class="tag">Soluções em TI</p>
+        </div>
         <nav class="nav">
           <a href="#servicos">Serviços</a>
           <a href="#sobre">Sobre</a>
           <a href="#contato">Contato</a>
+          <a class="btn small" href="#contato">Solicitar Proposta</a>
         </nav>
       </div>
     </header>
@@ -22,12 +30,21 @@
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-text">
-            <h2>Transformando tecnologia em resultados</h2>
-            <p>Consultoria, desenvolvimento e suporte para empresas que buscam crescimento com segurança e eficiência.</p>
-            <a class="btn primary" href="#contato">Fale conosco</a>
+            <h2>Transformamos tecnologia em vantagem competitiva</h2>
+            <p class="lead">Consultoria, desenvolvimento e suporte gerenciável — segurança, disponibilidade e desempenho para o seu negócio.</p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#contato">Solicitar proposta</a>
+              <a class="btn ghost" href="#servicos">Nossos serviços</a>
+            </div>
+
+            <ul class="hero-stats">
+              <li><strong>99.9%</strong><span>uptime</span></li>
+              <li><strong>+200</strong><span>projetos</span></li>
+              <li><strong>24/7</strong><span>suporte</span></li>
+            </ul>
           </div>
           <div class="hero-image">
-            <img src="https://via.placeholder.com/700x420.png?text=TechNow+TI" alt="Imagem de serviços de TI" />
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=5fd1d7c9f1a5b0c3f0b5b7d9f6c9a5d2" alt="Equipe de TI trabalhando" />
           </div>
         </div>
       </section>
@@ -38,18 +55,21 @@
 
         <div class="cards">
           <article class="card">
+            <div class="icon">⚙️</div>
             <h4>Consultoria em TI</h4>
             <p>Avaliação de infraestrutura, planejamento estratégico e roadmap tecnológico para sua empresa.</p>
           </article>
 
           <article class="card">
+            <div class="icon">💻</div>
             <h4>Desenvolvimento de Software</h4>
-            <p>Sistemas sob medida, aplicações web e integração entre plataformas com foco em qualidade.</p>
+            <p>Sistemas sob medida, aplicações web e integração entre plataformas com foco em qualidade e testes automatizados.</p>
           </article>
 
           <article class="card">
+            <div class="icon">🛡️</div>
             <h4>Suporte e Operações</h4>
-            <p>Suporte 24/7, monitoramento e gestão de incidentes para manter seus serviços no ar.</p>
+            <p>Suporte 24/7, monitoramento, backups e gestão de incidentes para manter seus serviços no ar.</p>
           </article>
         </div>
       </section>
@@ -73,16 +93,25 @@
         <p class="lead">Envie sua mensagem — responderemos em até 48 horas.</p>
 
         <form id="contactForm" class="form">
-          <label for="name">Nome</label>
-          <input id="name" name="name" type="text" required />
-
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required />
+          <div class="row">
+            <div class="col">
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="col">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
 
           <label for="message">Mensagem</label>
           <textarea id="message" name="message" rows="5" required></textarea>
 
-          <button class="btn primary" type="submit">Enviar</button>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Enviar</button>
+            <button class="btn ghost" type="reset">Limpar</button>
+          </div>
+
           <p id="formStatus" class="form-status" aria-live="polite"></p>
         </form>
       </section>
@@ -90,14 +119,19 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div>
+        <div class="footer-col">
           <strong>TechNow</strong>
           <p>Inovação em serviços de TI</p>
         </div>
-        <div class="socials">
-          <a href="#" aria-label="LinkedIn">LinkedIn</a>
-          <a href="#" aria-label="Twitter">Twitter</a>
-          <a href="#" aria-label="GitHub">GitHub</a>
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <p>contato@technow.com.br<br/>+55 (11) 4000-0000</p>
+        </div>
+        <div class="footer-col socials">
+          <h5>Siga-nos</h5>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+          <a href="#">GitHub</a>
         </div>
       </div>
       <div class="copyright">&copy; 2026 TechNow. Todos os direitos reservados.</div>
